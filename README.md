@@ -5,7 +5,7 @@ Proxy som lar Infotrygd hente og sende data mellom on-prem og tjenester i GCP og
 ## Avhengighetsrapportering
 
 Workflowen «Submit dependency graph» sender Maven-avhengighetsgrafen til GitHub
-for Dependabot. Den beholder Java 21 fra byggeflyten og bruker `GITHUB_TOKEN`
+for Dependabot. Den bruker Java 25 som byggeflyten og `GITHUB_TOKEN`
 til GitHub Packages. Den genererte Maven-settings-fila sendes eksplisitt til
 innsendingen.
 
