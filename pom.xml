@@ -29,11 +29,11 @@
         <kotlin.version>2.4.0</kotlin.version>
         <tomcat.version>11.0.25</tomcat.version>
 
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.2.1</springdoc.version>
 
-        <mockk.version>1.14.11</mockk.version>
-        <nav.security.version>7.0.1</nav.security.version>
-        <boot-conditionals.version>6.0.12</boot-conditionals.version>
+        <mockk.version>1.14.13</mockk.version>
+        <nav.security.version>7.1.6</nav.security.version>
+        <boot-conditionals.version>6.1.1</boot-conditionals.version>
     </properties>
 
     <scm>
@@ -52,6 +52,10 @@
         <dependency>
             <groupId>com.fasterxml.jackson.module</groupId>
             <artifactId>jackson-module-kotlin</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fasterxml.jackson.datatype</groupId>
+            <artifactId>jackson-datatype-jsr310</artifactId>
         </dependency>
 
         <dependency>
@@ -101,7 +105,7 @@
         <dependency>
             <groupId>org.apache.httpcomponents.client5</groupId>
             <artifactId>httpclient5</artifactId>
-            <version>5.6.5</version>
+            <version>5.6.6</version>
         </dependency>
 
         <!-- sikkerhet -->
@@ -123,7 +127,7 @@
         <dependency>
             <groupId>com.nimbusds</groupId>
             <artifactId>oauth2-oidc-sdk</artifactId>
-            <version>11.38.2</version>
+            <version>11.39.1</version>
         </dependency>
 
         <dependency>
@@ -209,7 +213,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
-                <version>3.6.1</version>
+                <version>3.7.0</version>
                 <configuration>
                     <!-- exclude tags -->
                     <!--suppress UnresolvedMavenProperty -->
